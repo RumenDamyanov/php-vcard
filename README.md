@@ -1,9 +1,27 @@
-# php-vcard
+# **[php-vcard](https://github.com/RumenDamyanov/php-vcard) package**
 
-[![Build Status](https://github.com/RumenDamyanov/php-vcard/actions/workflows/ci.yml/badge.svg)](https://github.com/RumenDamyanov/php-vcard/actions)
-[![codecov](https://codecov.io/gh/RumenDamyanov/php-vcard/graph/badge.svg?token=WKgaDnpzJC)](https://codecov.io/gh/RumenDamyanov/php-vcard)
+[![CI](https://github.com/RumenDamyanov/php-vcard/actions/workflows/ci.yml/badge.svg)](https://github.com/RumenDamyanov/php-vcard/actions/workflows/ci.yml)
+[![Analyze](https://github.com/RumenDamyanov/php-vcard/actions/workflows/analyze.yml/badge.svg)](https://github.com/RumenDamyanov/php-vcard/actions/workflows/analyze.yml)
+[![Style](https://github.com/RumenDamyanov/php-vcard/actions/workflows/style.yml/badge.svg)](https://github.com/RumenDamyanov/php-vcard/actions/workflows/style.yml)
+[![CodeQL](https://github.com/RumenDamyanov/php-vcard/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/RumenDamyanov/php-vcard/actions/workflows/github-code-scanning/codeql)
+[![Dependabot](https://github.com/RumenDamyanov/php-vcard/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/RumenDamyanov/php-vcard/actions/workflows/dependabot/dependabot-updates)
+[![codecov](https://codecov.io/gh/RumenDamyanov/php-vcard/branch/master/graph/badge.svg)](https://codecov.io/gh/RumenDamyanov/php-vcard)
 
 A framework-agnostic PHP package to generate vCard files (compatible with iPhone, Android, Gmail, iCloud, etc.), with out-of-the-box support for Laravel and Symfony.
+
+## 📦 Part of the vCard Family
+
+- 🐘 **[php-vcard](https://github.com/RumenDamyanov/php-vcard)** - PHP 8.3+ implementation (this package)
+- 🔷 **[go-vcard](https://github.com/RumenDamyanov/go-vcard)** - Go implementation
+
+## 🔗 Recommended Projects
+
+- 📅 **[php-calendar](https://github.com/RumenDamyanov/php-calendar)** - RFC 5545 calendar files for Laravel, Symfony, and plain PHP
+- 🤖 **[php-chatbot](https://github.com/RumenDamyanov/php-chatbot)** - AI chat completions for PHP applications
+- 📰 **[php-feed](https://github.com/RumenDamyanov/php-feed)** - RSS and Atom feeds
+- 🌍 **[php-geolocation](https://github.com/RumenDamyanov/php-geolocation)** - Cloudflare visitor country, language, and client headers
+- 🔍 **[php-seo](https://github.com/RumenDamyanov/php-seo)** - Meta tags, structured data, and SEO helpers
+- 🗺️ **[php-sitemap](https://github.com/RumenDamyanov/php-sitemap)** - XML, HTML, text, and Google News sitemaps
 
 ## Features
 
@@ -102,10 +120,22 @@ This approach makes the package more reliable, easier to understand, and ensures
 composer test
 
 # Run tests with coverage
-composer test-coverage
+composer coverage
 
-# Generate HTML coverage report
-composer test-coverage-html
+# Generate an HTML coverage report
+composer coverage-html
+
+# Run static analysis
+composer analyze
+
+# Check code style
+composer style
+
+# Fix code style
+composer fix
+
+# Run tests, analysis, and style
+composer quality
 ```
 
 ## Contributing

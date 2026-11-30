@@ -8,3 +8,11 @@ composer.lock
 .php-cs-fixer.cache
 coverage.xml
 phpunit.xml.bak
+/build/
+/wiki/
+/.ai/
+/.cursor/
+/.idea/
+.phpunit.cache/
+.phpstan.cache/
+.phpcs-cache
