@@ -13,6 +13,7 @@ A framework-agnostic PHP package to generate vCard files (compatible with iPhone
 
 - 🐘 **[php-vcard](https://github.com/RumenDamyanov/php-vcard)** - PHP 8.3+ implementation (this package)
 - 🔷 **[go-vcard](https://github.com/RumenDamyanov/go-vcard)** - Go implementation
+- 🦀 **[rust-vcard](https://github.com/RumenDamyanov/rust-vcard)** - Rust implementation
 
 ## 🔗 Recommended Projects
 
