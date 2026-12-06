@@ -1,33 +1,7 @@
 # Funding
 
-If you find php-vcard useful and want to support its development, consider sponsoring the project:
+Support this project on [Liberapay](https://liberapay.com/RumenX).
 
-## GitHub Sponsors
+[![Donate using Liberapay](https://liberapay.com/assets/widgets/donate.svg)](https://liberapay.com/RumenX/donate)
 
-You can sponsor this project through [GitHub Sponsors](https://github.com/sponsors/RumenDamyanov).
-
-## Other Ways to Support
-
-- ⭐ **Star the repository** on GitHub
-- 🐛 **Report bugs** and help improve the package
-- 💡 **Suggest features** that would benefit the community
-- 📖 **Improve documentation** with better examples
-- 🔀 **Contribute code** by submitting pull requests
-- 📢 **Spread the word** about php-vcard
-
-## What Your Support Helps With
-
-- Maintenance and bug fixes
-- New feature development
-- Documentation improvements
-- Community support
-- Testing across different PHP versions
-- Integration with new frameworks
-
-## Corporate Sponsorship
-
-For corporate sponsorship opportunities, please contact: contact@rumenx.com
-
----
-
-Thank you for your support! Every contribution, whether financial or otherwise, helps make php-vcard better for everyone. 💖
+The button opens the donation form and does not prefill an amount. Liberapay accepts three optional query parameters on that URL: `amount`, `currency` (such as `EUR` or `USD`), and `period` (`weekly`, `monthly`, or `yearly`). For example, `https://liberapay.com/RumenX/donate?amount=5&currency=EUR&period=monthly` suggests €5 per month. The donor can still change every value.
