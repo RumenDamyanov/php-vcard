@@ -11,7 +11,7 @@ A framework-agnostic PHP package to generate vCard files (compatible with iPhone
 
 ## 📦 Part of the vCard Family
 
-- 🐘 **[php-vcard](https://github.com/RumenDamyanov/php-vcard)** - PHP 8.3+ implementation (this package)
+- 🐘 **[php-vcard](https://github.com/RumenDamyanov/php-vcard)** - PHP 8.4+ implementation (this package)
 - 🔷 **[go-vcard](https://github.com/RumenDamyanov/go-vcard)** - Go implementation
 - 🦀 **[rust-vcard](https://github.com/RumenDamyanov/rust-vcard)** - Rust implementation
 
@@ -23,6 +23,8 @@ A framework-agnostic PHP package to generate vCard files (compatible with iPhone
 - 🌍 **[php-geolocation](https://github.com/RumenDamyanov/php-geolocation)** - Cloudflare visitor country, language, and client headers
 - 🔍 **[php-seo](https://github.com/RumenDamyanov/php-seo)** - Meta tags, structured data, and SEO helpers
 - 🗺️ **[php-sitemap](https://github.com/RumenDamyanov/php-sitemap)** - XML, HTML, text, and Google News sitemaps
+- 🧮 **[php-assign](https://github.com/RumenDamyanov/php-assign)** - linear assignment for rectangular cost tables
+- 🔤 **[php-langid](https://github.com/RumenDamyanov/php-langid)** - language detection for text and files
 
 ## Features
 
@@ -34,7 +36,7 @@ A framework-agnostic PHP package to generate vCard files (compatible with iPhone
 
 ## Installation
 
-Requires **PHP 8.3** or newer.
+Requires **PHP 8.4** or newer.
 
 ```bash
 composer require rumenx/php-vcard
